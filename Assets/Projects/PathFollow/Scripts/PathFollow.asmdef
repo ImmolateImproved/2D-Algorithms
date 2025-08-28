@@ -1,0 +1,16 @@
+{
+    "name": "PathFollow",
+    "rootNamespace": "",
+    "references": [
+        "GUID:6959adef62044ed458c2580fd87171c8"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
